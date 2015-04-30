@@ -1,4 +1,4 @@
-# Este é o repositorio de interligencia de negocio da Deso
+# Este é o repositorio de inteligencia de negocio da Deso (teste)
 
 * item 1
-* item2
+* item 2
